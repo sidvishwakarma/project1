@@ -1,0 +1,12 @@
+{
+  "name": "coderwaa-website",
+  "version": "1.0.0",
+  "description": "CoderWaa - Modern software startup website with Vercel Speed Insights",
+  "scripts": {
+    "dev": "npx serve .",
+    "deploy": "vercel"
+  },
+  "keywords": ["website", "startup", "speed-insights"],
+  "author": "",
+  "license": "ISC"
+}
